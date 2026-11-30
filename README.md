@@ -55,7 +55,22 @@ By analyzing publicly available advertisements, landing pages, campaign outcomes
 
 ## 🏗️ System Architecture
 
-mermaid flowchart TD     A[Competitor Ads & Landing Pages] --> B[Firecrawl]     B --> C[Data Collection]     C --> D[Pandas Data Processing]     D --> E[Advertising Insights]      F[Historical Campaign Data] --> G[Memento Memory]     G --> H[Past Experiments & Outcomes]      E --> I[LLM Optimization Engine]     H --> I      J[User Marketing Input] --> I      I --> K[Optimized Ad Copy]     K --> L[Recommendations & Variations] 
+flowchart TD
+    A[Competitor Ads & Landing Pages] --> B[Firecrawl]
+    B --> C[Data Collection]
+    C --> D[Pandas Data Processing]
+    D --> E[Advertising Insights]
+
+    F[Historical Campaign Data] --> G[Memento Memory]
+    G --> H[Past Experiments & Outcomes]
+
+    E --> I[LLM Optimization Engine]
+    H --> I
+
+    J[User Marketing Input] --> I
+
+    I --> K[Optimized Ad Copy]
+    K --> L[Recommendations & Variations]
 
 ## 🔄 Application Workflow
 
@@ -69,8 +84,27 @@ mermaid flowchart TD     A[Competitor Ads & Landing Pages] --> B[Firecrawl]     
 
 ## 📂 Project Structure
 
-text AdCopyLab-AI/ │ ├── frontend/ │ 
-                  ├── backend/ │   ├── app.py │   ├── routes/ │   ├── services/ │   │   ├── firecrawl_service.py │   │   ├── data_processor.py │   │   ├── memory_service.py │   │   └── llm_service.py │   │ │   └── ... │ ├── data/ │ ├── .env.example ├── .gitignore ├── requirements.txt └── README.md 
+AdCopyLab-AI/
+│
+├── frontend/
+│
+├── backend/
+│   ├── app.py
+│   ├── routes/
+│   ├── services/
+│   │   ├── firecrawl_service.py
+│   │   ├── data_processor.py
+│   │   ├── memory_service.py
+│   │   └── llm_service.py
+│   │
+│   └── ...
+│
+├── data/
+│
+├── .env.example
+├── .gitignore
+├── requirements.txt
+└── README.md
 
 ## ⚙️ Installation & Setup
 

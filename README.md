@@ -1,0 +1,2 @@
+# AdCopyLab-AI
+AdCopyLab AI is a Generative AI-powered advertising message optimizer designed to help performance marketing teams create more effective ad copy. It uses Firecrawl to collect competitor advertisements and landing-page content, Pandas to process and analyze data, and Memento to store historical campaign experiments and outcomes. By combining current market insights with past campaign knowledge, an LLM generates optimized advertising messages with actionable recommendations to improve clarity, value propositions, audience engagement, and conversion potential.

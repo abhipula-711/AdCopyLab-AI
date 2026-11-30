@@ -105,7 +105,6 @@ AdCopyLab-AI/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
-
 ## ⚙️ Installation & Setup
 
 ### 1. Clone the Repository

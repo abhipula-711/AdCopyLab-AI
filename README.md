@@ -1,5 +1,5 @@
 # AdCopyLab-AI
-AdCopyLab AI is a Generative AI-powered advertising message optimizer designed to help performance marketing teams create more effective ad copy. It uses Firecrawl to collect competitor advertisements and landing-page content, Pandas to process and analyze data, and Memento to store historical campaign experiments and outcomes. By combining current market insights with past campaign knowledge, an LLM generates optimized advertising messages with actionable recommendations to improve clarity, value propositions, audience engagement, and conversion potential.
+AdCopyLab AI is a Generative AI-powered advertising message optimizer designed to help performance marketing teams create more effective ad copy. It uses Firecrawl to collect competitor advertisements and landing-page content, Pandas to process and analyze data, and Memento to store historical campaign experiments and outcomes. By combining current market insights with past campaign knowledge, and LLM generates optimized advertising messages with actionable recommendations to improve clarity, value propositions, audience engagement, and conversion potential.
 # AdCopyLab AI 🚀
 ### Advertising Message Optimizer
 
@@ -55,6 +55,7 @@ By analyzing publicly available advertisements, landing pages, campaign outcomes
 
 ## 🏗️ System Architecture
 
+```mermaid
 flowchart TD
     A[Competitor Ads & Landing Pages] --> B[Firecrawl]
     B --> C[Data Collection]
@@ -71,6 +72,7 @@ flowchart TD
 
     I --> K[Optimized Ad Copy]
     K --> L[Recommendations & Variations]
+```
 
 ## 🔄 Application Workflow
 
@@ -84,10 +86,9 @@ flowchart TD
 
 ## 📂 Project Structure
 
+```text
 AdCopyLab-AI/
-│
 ├── frontend/
-│
 ├── backend/
 │   ├── app.py
 │   ├── routes/
@@ -96,48 +97,63 @@ AdCopyLab-AI/
 │   │   ├── data_processor.py
 │   │   ├── memory_service.py
 │   │   └── llm_service.py
-│   │
 │   └── ...
-│
 ├── data/
-│
 ├── .env.example
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+```
+
 ## ⚙️ Installation & Setup
 
 ### 1. Clone the Repository
 
-bash git clone https://github.com/abhipula-711/AdCopyLab-AI.git
+```bash
+git clone https://github.com/abhipula-711/AdCopyLab-AI.git
+```
 
 ### 2. Navigate to the Project Directory
 
-bash cd AdCopyLab-AI 
+```bash
+cd AdCopyLab-AI
+```
 
 ### 3. Create a Virtual Environment
 
-bash python -m venv venv 
+```bash
+python -m venv venv
+```
 
 ### 4. Activate the Virtual Environment
 
-macOS / Linux
+**macOS / Linux:**
 
-bash source venv/bin/activate 
+```bash
+source venv/bin/activate
+```
 
-Windows
+**Windows:**
 
-bash venv\Scripts\activate 
+```bash
+venv\Scripts\activate
+```
 
 ### 5. Install Dependencies
 
-bash pip install -r requirements.txt 
+```bash
+pip install -r requirements.txt
+```
 
 ### 6. Configure Environment Variables
 
-Create a .env file in the root directory and add your API credentials.
+Create a `.env` file in the root directory and add your API credentials:
 
-env FIRECRAWL_API_KEY=your_firecrawl_api_key LLM_API_KEY=your_llm_api_key MEMENTO_API_KEY=your_memento_api_key 
+```env
+FIRECRAWL_API_KEY=your_firecrawl_api_key
+LLM_API_KEY=your_llm_api_key
+MEMENTO_API_KEY=your_memento_api_key
+```
 
 Replace the placeholders with your actual API keys.
 
@@ -147,7 +163,9 @@ Start the application using the appropriate command for your implementation.
 
 For example, if the backend uses Flask:
 
-bash python app.py 
+```bash
+python app.py
+```
 
 ## 🔐 Environment Variables
 
@@ -157,7 +175,7 @@ bash python app.py
 | LLM_API_KEY | API key for the selected language model |
 | MEMENTO_API_KEY | Credential for the Memento integration, if required |
 
-Security Note: Never share or upload your API keys. Keep your .env file excluded from version control.
+**Security Note:** Never share or upload your API keys. Keep your `.env` file excluded from version control.
 
 ## 📊 Expected Output
 
@@ -194,11 +212,11 @@ AdCopyLab AI aims to provide:
 
 ## 👥 Project Team
 
-Project: AdCopyLab AI – Advertising Message Optimizer
+**Project:** AdCopyLab AI – Advertising Message Optimizer
 
-Project Type: Generative AI Application
+**Project Type:** Generative AI Application
 
-Team Size: 4
+**Team Size:** 4
 
 | Team Member | Role |
 |---|---|
@@ -234,4 +252,4 @@ An appropriate open-source license may be added if the project is intended for p
 <p align="center">
   <strong>AdCopyLab AI</strong><br>
   Smarter Insights. Better Advertising. Stronger Campaigns.
-<
+</p>

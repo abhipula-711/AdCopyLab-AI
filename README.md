@@ -69,7 +69,8 @@ mermaid flowchart TD     A[Competitor Ads & Landing Pages] --> B[Firecrawl]     
 
 ## 📂 Project Structure
 
-text AdCopyLab-AI/ │ ├── frontend/ │ ├── backend/ │   ├── app.py │   ├── routes/ │   ├── services/ │   │   ├── firecrawl_service.py │   │   ├── data_processor.py │   │   ├── memory_service.py │   │   └── llm_service.py │   │ │   └── ... │ ├── data/ │ ├── .env.example ├── .gitignore ├── requirements.txt └── README.md 
+text AdCopyLab-AI/ │ ├── frontend/ │ 
+                  ├── backend/ │   ├── app.py │   ├── routes/ │   ├── services/ │   │   ├── firecrawl_service.py │   │   ├── data_processor.py │   │   ├── memory_service.py │   │   └── llm_service.py │   │ │   └── ... │ ├── data/ │ ├── .env.example ├── .gitignore ├── requirements.txt └── README.md 
 
 ## ⚙️ Installation & Setup
 

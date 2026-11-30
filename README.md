@@ -110,7 +110,7 @@ AdCopyLab-AI/
 
 ### 1. Clone the Repository
 
-bash git clone https://github.com/YOUR-USERNAME/AdCopyLab-AI.git 
+bash git clone https://github.com/abhipula-711/AdCopyLab-AI.git
 
 ### 2. Navigate to the Project Directory
 
